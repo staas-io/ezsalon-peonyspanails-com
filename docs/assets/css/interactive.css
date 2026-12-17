@@ -1,0 +1,20 @@
+/* States the crawl stripped (SingleFile drops rules for unmatched states). */
+.offcanvas__area.is-open { transform: translateX(0); }
+.body-overlay.is-open { opacity: .7; visibility: visible; }
+.tp-search-area { position: fixed; inset: 0 0 auto 0; z-index: 10000; background: #fff; padding: 60px 0; transform: translateY(-100%); visibility: hidden; opacity: 0; }
+.tp-search-area.is-open { transform: none; visibility: visible; opacity: 1; }
+.back-to-top-wrapper { position: fixed; right: 50px; bottom: 60px; z-index: 99; opacity: 0; visibility: hidden; transform: translateY(20px); }
+.back-to-top-wrapper.is-visible { opacity: 1; visibility: visible; transform: none; }
+.tp-header-sticky.is-stuck { position: fixed; top: 0; left: 0; right: 0; z-index: 999; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+.tp-header-transparent { position: absolute; left: 0; right: 0; z-index: 99; }
+.tp-header-transparent.is-stuck .main-menu.menu-style-3 > nav > ul > li > a,
+.tp-header-transparent.is-stuck .tp-header-action-btn { color: var(--tp-common-black); }
+.tp-header-transparent.is-stuck .logo-light { display: none; }
+.tp-header-transparent.is-stuck .logo-dark { display: inline-block; }
+.tp-slider-active-3 { position: relative; overflow: hidden; }
+.tp-slider-active-3 .owl-stage { display: block; position: relative; width: auto !important; transform: none !important; }
+.tp-slider-active-3 .owl-item { width: 100% !important; display: none; }
+.tp-slider-active-3 .owl-item.active { display: block; animation: fadeIn 1s; }
+.tp-product-categories-slider .swiper-wrapper { display: flex; gap: 20px; overflow-x: auto; transform: none !important; scroll-snap-type: x mandatory; }
+.tp-product-categories-slider .swiper-slide { flex: 0 0 calc(20% - 16px); min-width: 180px; width: auto !important; margin: 0 !important; scroll-snap-align: start; }
+.iti__hide { display: none; }

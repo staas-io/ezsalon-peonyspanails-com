@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5, user-scalable=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description | escape }}">
+<link rel="canonical" href="https://peonyspanails.com{{ page.url }}">
+<meta name="robots" content="index, follow">
+<meta property="og:site_name" content="Peony Nails Spa">
+<meta property="og:type" content="{{ ogType | default: 'article' }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="https://peonyspanails.com{{ page.url }}">
+{% if ogImage %}<meta property="og:image" content="{{ ogImage }}">{% endif %}
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ description | escape }}">
+<link rel="icon" href="/assets/images/favicon.ico">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/interactive.css">
+{% if pageStyles %}<style>{{ pageStyles }}</style>{% endif %}
+</head>
+{{ content }}
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
