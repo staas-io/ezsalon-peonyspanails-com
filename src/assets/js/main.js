@@ -78,15 +78,4 @@
     dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); auto(); }); });
     go(0); auto();
   });
-
-  // Image zoom
-  var full = $('#full-image');
-  $$('img[style*="zoom-in"]').forEach(function (img) {
-    img.addEventListener('click', function () {
-      if (!full) return;
-      full.src = img.src;
-      var box = full.closest('[id]') && full.parentElement;
-      if (box) box.style.display = 'flex';
-    });
-  });
 })();
